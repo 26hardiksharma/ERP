@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">EduTrack</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue to EduTrack</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_roll_number">Roll Number</string>
+    <string name="hint_dob">Date of Birth</string>
+    <string name="btn_login">Sign In</string>
+    <string name="tab_teacher">Teacher</string>
+    <string name="tab_student">Student</string>
+    <string name="login_remember">Remember me</string>
+
+    <!-- Teacher Dashboard -->
+    <string name="teacher_dashboard_title">Dashboard</string>
+    <string name="teacher_greeting">Good Morning</string>
+    <string name="menu_add_student">Add Student</string>
+    <string name="menu_view_students">View Students</string>
+    <string name="menu_analytics">Analytics</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_export_report">Export Report</string>
+    <string name="quick_stats">Quick Stats</string>
+    <string name="total_students">Total Students</string>
+    <string name="class_average">Class Average</string>
+    <string name="pass_rate">Pass Rate</string>
+    <string name="top_scorer">Top Scorer</string>
+
+    <!-- Student Dashboard -->
+    <string name="student_dashboard_title">My Dashboard</string>
+    <string name="view_profile">View Profile</string>
+    <string name="view_results">View Results</string>
+    <string name="view_analytics">View Analytics</string>
+
+    <!-- Add Student -->
+    <string name="add_student_title">Add New Student</string>
+    <string name="edit_student_title">Edit Student</string>
+    <string name="step_personal">Personal Info</string>
+    <string name="step_academic">Academic Info</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_class_section">Class / Section</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_gender">Gender</string>
+    <string name="hint_contact">Contact Number</string>
+    <string name="hint_subject1">Mathematics</string>
+    <string name="hint_subject2">Science</string>
+    <string name="hint_subject3">English</string>
+    <string name="hint_subject4">History</string>
+    <string name="hint_subject5">Computer Science</string>
+    <string name="hint_attendance">Attendance %</string>
+    <string name="hint_remarks">Remarks (optional)</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_save">Save Student</string>
+
+    <!-- Student List -->
+    <string name="student_list_title">Students</string>
+    <string name="search_hint">Search by name or roll number…</string>
+    <string name="filter_all">All</string>
+    <string name="empty_list">No students found</string>
+    <string name="empty_list_sub">Tap + to add your first student</string>
+
+    <!-- Student Detail -->
+    <string name="student_detail_title">Student Profile</string>
+    <string name="section_personal">Personal Information</string>
+    <string name="section_academic">Academic Performance</string>
+    <string name="label_roll">Roll No</string>
+    <string name="label_class">Class</string>
+    <string name="label_age">Age</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_contact">Contact</string>
+    <string name="label_total">Total</string>
+    <string name="label_average">Average</string>
+    <string name="label_grade">Grade</string>
+    <string name="label_result">Result</string>
+    <string name="label_attendance">Attendance</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_export_pdf">PDF</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Class Analytics</string>
+    <string name="stats_mean">Mean</string>
+    <string name="stats_median">Median</string>
+    <string name="stats_mode">Mode</string>
+    <string name="stats_stddev">Std Dev</string>
+    <string name="stats_min">Min</string>
+    <string name="stats_max">Max</string>
+    <string name="chart_bar">Marks</string>
+    <string name="chart_pie">Pass / Fail</string>
+    <string name="chart_line">Trends</string>
+    <string name="chart_histogram">Distribution</string>
+
+    <!-- General -->
+    <string name="btn_logout">Logout</string>
+    <string name="dialog_delete_title">Delete Student</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this student? This action cannot be undone.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="pass">PASS</string>
+    <string name="fail">FAIL</string>
+
+    <!-- Announcements -->
+    <string name="announcements_title">ANNOUNCEMENTS</string>
+    <string name="new_announcement">New Announcement</string>
+    <string name="announcement_hint_title">Announcement Title</string>
+    <string name="announcement_hint_message">Type your announcement here…</string>
+    <string name="announcement_select_class">Select Class / Section</string>
+    <string name="announcement_post">Post</string>
+    <string name="announcement_empty">No announcements yet</string>
+    <string name="announcement_empty_student">No announcements for your class</string>
+
+    <!-- Gender spinner items -->
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+</resources>
